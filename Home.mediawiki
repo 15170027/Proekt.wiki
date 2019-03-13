@@ -7,11 +7,14 @@
 ===Фрагмент кода программы===
 # Хы
 # хыхы   
- int i,k;
+<source lang=c>
+
+int i,k;
   char str[255];
   printf("Vvedite stroky:");
   gets(str);
 
+</source>
 ===Таблица описания фрагментов кода== 
 {| 
 ! style="text-align:left;"| Фрагмент кода
