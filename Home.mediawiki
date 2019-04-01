@@ -35,7 +35,7 @@ int i,k;
 сюда скрин вставь, дядя
 ==Список участников проекта==
 * Арс
-* Леха
+* Леха [mailto:aleksei.domrachev@mail.ru]
 * Арт 
 * Рус [mailto:masikc09@yandex.ru]
 * Алм
