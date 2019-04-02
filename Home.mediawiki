@@ -34,7 +34,7 @@ int i,k;
 ===Подготовка к выполнению программы===
 [[https://user-images.githubusercontent.com/47584687/55402995-38401c80-556e-11e9-8b1c-3ca85cfa8fed.jpg]]
 ==Список участников проекта==
-* Арс  [mailto:arsars9@mail.ru]
+* Арс  [mailto:arsars97@mail.ru]
 * Леха [mailto:aleksei.domrachev@mail.ru]
 * Арт [mailto:artur102430@gmail.ru]
 * Рус [mailto:masikc09@yandex.ru]
