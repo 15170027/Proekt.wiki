@@ -38,7 +38,7 @@ https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/1a/1a7090ac
 * Леха [mailto:aleksei.domrachev@mail.ru]
 * Арт 
 * Рус [mailto:masikc09@yandex.ru]
-* Алм
+* Алм [mailto:almazkhannanov@myandex.ru]
 ==Порядок выполнения работы программой==
 # Ввод текста в окно программы
 # Программа обрабатывает текст
