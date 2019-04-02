@@ -32,7 +32,7 @@ int i,k;
 |4
 |}
 ===Пример выполнения программы===
-https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/1a/1a7090ac6a1d967aa71417284c8e2ea276e061eb_full.jpg
+[[https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/1a/1a7090ac6a1d967aa71417284c8e2ea276e061eb_full.jpg]]
 ==Список участников проекта==
 * Арс
 * Леха [mailto:aleksei.domrachev@mail.ru]
